@@ -328,4 +328,3 @@ Người dùng (Trình duyệt)
 
 ---
 
-*Chúc nhóm bạn bảo vệ đồ án đạt điểm tối đa!*
