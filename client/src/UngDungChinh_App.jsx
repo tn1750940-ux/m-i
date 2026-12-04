@@ -5,6 +5,7 @@ import { TuyenDuongBaoVe } from './thanh_phan/TuyenDuongBaoVe_UIUX.jsx';
 import { TrangChu } from './trang/TrangChu_UIUX.jsx';
 import { TrangDangNhap } from './trang/TrangDangNhap_UIUX.jsx';
 import { TrangDangKy } from './trang/TrangDangKy_UIUX.jsx';
+import { TrangQuenMatKhau } from './trang/TrangQuenMatKhau_UIUX.jsx';
 import { TrangDanhSachKyThi } from './trang/TrangDanhSachKyThi_UIUX.jsx';
 import { TrangLamBaiThi } from './trang/TrangLamBaiThi_UIUX.jsx';
 import { TrangKetQuaBaiThi } from './trang/TrangKetQuaBaiThi_UIUX.jsx';
@@ -25,6 +26,7 @@ export const UngDungChinh = () => {
         <Route index element={<TrangChu />} />
         <Route path="dang-nhap" element={<TrangDangNhap />} />
         <Route path="dang-ky" element={<TrangDangKy />} />
+        <Route path="quen-mat-khau" element={<TrangQuenMatKhau />} />
         <Route path="ky-thi" element={<TrangDanhSachKyThi />} />
 
         {/* Tuyến dành cho người dùng đã đăng nhập */}

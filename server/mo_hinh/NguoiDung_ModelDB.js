@@ -53,6 +53,21 @@ const luocDoNguoiDung = new mongoose.Schema(
       type: String,
       default: '',
     },
+    maOTPDatLaiMatKhau: {
+      type: String,
+      default: null,
+      select: false,
+    },
+    hanOTPDatLaiMatKhau: {
+      type: Date,
+      default: null,
+      select: false,
+    },
+    soLanNhapSaiOTP: {
+      type: Number,
+      default: 0,
+      select: false,
+    },
   },
   {
     timestamps: true,

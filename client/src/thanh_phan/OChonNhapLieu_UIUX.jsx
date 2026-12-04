@@ -1,4 +1,5 @@
-import { forwardRef } from 'react';
+import { forwardRef, useState } from 'react';
+import { Eye, EyeOff } from 'lucide-react';
 import { HopChonTuyChinh } from './HopChonTuyChinh_UIUX.jsx';
 
 export const OChonNhapLieu = forwardRef(function OChonNhapLieu(
@@ -20,6 +21,10 @@ export const OChonNhapLieu = forwardRef(function OChonNhapLieu(
   },
   ref
 ) {
+  const [hienMatKhau, setHienMatKhau] = useState(false);
+  const laOMatKhau = loai === 'password';
+  const loaiThucTe = laOMatKhau && hienMatKhau ? 'text' : loai;
+
   if (Array.isArray(danhSachChon)) {
     return (
       <HopChonTuyChinh
@@ -68,6 +73,36 @@ export const OChonNhapLieu = forwardRef(function OChonNhapLieu(
           className={lopChungInput}
           {...thuocTinhKhac}
         />
+      ) : laOMatKhau ? (
+        <div className="relative">
+          <input
+            ref={ref}
+            id={id}
+            type={loaiThucTe}
+            value={giaTri}
+            onChange={khiThayDoi}
+            placeholder={goiY}
+            disabled={disabled}
+            aria-invalid={Boolean(loi)}
+            className={`${lopChungInput} pr-10`}
+            {...thuocTinhKhac}
+          />
+          <button
+            type="button"
+            tabIndex={-1}
+            disabled={disabled}
+            onClick={() => setHienMatKhau((cu) => !cu)}
+            aria-label={hienMatKhau ? 'Ẩn mật khẩu' : 'Hiện mật khẩu'}
+            title={hienMatKhau ? 'Ẩn mật khẩu' : 'Hiện mật khẩu'}
+            className="absolute inset-y-0 right-0 flex items-center px-3 text-slate-400 transition-colors hover:text-[#004fad] focus:outline-none disabled:opacity-40 dark:hover:text-sky-400"
+          >
+            {hienMatKhau ? (
+              <EyeOff className="h-4 w-4" aria-hidden="true" />
+            ) : (
+              <Eye className="h-4 w-4" aria-hidden="true" />
+            )}
+          </button>
+        </div>
       ) : (
         <input
           ref={ref}

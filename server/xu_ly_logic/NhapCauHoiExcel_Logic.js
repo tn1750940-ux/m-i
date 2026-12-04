@@ -59,7 +59,14 @@ const layGiaTriCot = (dongDaChuanHoa, danhSachTenCot) => {
  */
 
 export const phanTichTepCauHoiExcelCSV = (boDemTep, monHocId, nguoiTaoId) => {
-  const soLamViec = XLSX.read(boDemTep, { type: 'buffer', codepage: 65001 });
+  const laTepExcelNhiPhan =
+    boDemTep.length >= 2 &&
+    ((boDemTep[0] === 0x50 && boDemTep[1] === 0x4b) ||
+      (boDemTep[0] === 0xd0 && boDemTep[1] === 0xcf));
+
+  const soLamViec = laTepExcelNhiPhan
+    ? XLSX.read(boDemTep, { type: 'buffer', codepage: 65001 })
+    : XLSX.read(boDemTep.toString('utf8').replace(/^\uFEFF/, ''), { type: 'string' });
   const tenTrangDau = soLamViec.SheetNames[0];
 
   if (!tenTrangDau) {

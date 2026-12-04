@@ -1,7 +1,6 @@
 import { useState, useMemo } from 'react';
 import { Link, NavLink, useNavigate } from 'react-router-dom';
 import {
-  GraduationCap,
   Sun,
   Moon,
   LogOut,
@@ -124,12 +123,14 @@ export const ThanhDieuHuong = ({ thuGonSidebar = false, khiChuyenSidebar }) => {
             </button>
 
             <Link to="/" className="flex items-center gap-2.5">
-              <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#ec1921] text-white shadow-md ring-2 ring-white/25 transition-transform duration-300 hover:scale-105">
-                <GraduationCap className="h-6 w-6" />
-              </span>
+              <img
+                src="/logo-ptit.jpg"
+                alt="Logo PTIT"
+                className="h-10 w-10 rounded-xl bg-white object-contain p-0.5 shadow-md ring-2 ring-white/25 transition-transform duration-300 hover:scale-105"
+              />
               <div className="leading-tight">
                 <span className="block text-base font-black tracking-tight text-white sm:text-lg">
-                  EXAM<span className="text-[#f4c758]">HUB</span>
+                  PTIT<span className="text-[#f4c758]">TEST</span>
                 </span>
                 <span className="hidden text-[9px] font-semibold uppercase tracking-wider text-sky-100/90 sm:block">
                   Hệ thống thi trắc nghiệm trực tuyến
@@ -286,9 +287,16 @@ export const ThanhDieuHuong = ({ thuGonSidebar = false, khiChuyenSidebar }) => {
             className="relative flex h-full w-72 max-w-[85vw] flex-col bg-[#08345c] p-4 text-white shadow-2xl"
           >
             <div className="flex items-center justify-between border-b border-white/15 pb-3">
-              <span className="text-base font-black">
-                EXAM<span className="text-[#f4c758]">HUB</span>
-              </span>
+              <div className="flex items-center gap-2">
+                <img
+                  src="/logo-ptit.jpg"
+                  alt="Logo PTIT"
+                  className="h-7 w-7 rounded-lg bg-white object-contain p-0.5 shadow"
+                />
+                <span className="text-base font-black">
+                  PTIT<span className="text-[#f4c758]">TEST</span>
+                </span>
+              </div>
               <button
                 type="button"
                 onClick={() => setMoMenuDiDong(false)}

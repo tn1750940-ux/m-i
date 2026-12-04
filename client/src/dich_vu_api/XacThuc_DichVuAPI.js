@@ -44,3 +44,21 @@ export const goiDoiMatKhau = async (duLieu) => {
  * - Chức năng: Gửi PUT /api/auth/change-password để đổi mật khẩu có kiểm tra mật khẩu cũ ở server.
  * - Kiến thức áp dụng: ES6 Async/Await, Axios PUT.
  */
+
+export const goiYeuCauQuenMatKhau = async (duLieu) => {
+  return mayKhachAxios.post('/auth/forgot-password', duLieu);
+};
+/*
+ * [GHI CHÚ HÀM]: goiYeuCauQuenMatKhau
+ * - Chức năng: Gửi POST /api/auth/forgot-password yêu cầu máy chủ gửi mã xác minh OTP 6 chữ số tới email người dùng.
+ * - Kiến thức áp dụng: ES6 Async/Await, Axios POST.
+ */
+
+export const goiXacNhanDatLaiMatKhau = async (duLieu) => {
+  return mayKhachAxios.post('/auth/reset-password', duLieu);
+};
+/*
+ * [GHI CHÚ HÀM]: goiXacNhanDatLaiMatKhau
+ * - Chức năng: Gửi POST /api/auth/reset-password kèm email, mã OTP 6 chữ số và mật khẩu mới để khôi phục tài khoản.
+ * - Kiến thức áp dụng: ES6 Async/Await, Axios POST.
+ */

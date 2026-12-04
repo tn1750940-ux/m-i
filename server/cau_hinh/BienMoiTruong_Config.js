@@ -26,6 +26,11 @@ export const bienMoiTruong = {
   thoiHanJWT: process.env.JWT_EXPIRES_IN || '7d',
   danhSachNguonCORS: phanTichDanhSachNguonCORS(process.env.CLIENT_URLS),
   thoiGianAnHanGiay: Number(process.env.THOI_GIAN_AN_HAN_GIAY) || 5,
+  smtpHost: process.env.SMTP_HOST || 'smtp.gmail.com',
+  smtpPort: Number(process.env.SMTP_PORT) || 587,
+  smtpUser: (process.env.SMTP_USER || '').trim(),
+  smtpPass: (process.env.SMTP_PASS || '').replace(/\s+/g, ''),
+  smtpFrom: process.env.SMTP_FROM || process.env.SMTP_USER || 'PTITTEST <no-reply@ptittest.vn>',
 };
 
 export const kiemTraBienMoiTruongBatBuoc = () => {

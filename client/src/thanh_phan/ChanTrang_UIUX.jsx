@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { GraduationCap, ShieldCheck, BookOpen, BarChart3, Award } from 'lucide-react';
+import { ShieldCheck, BookOpen, BarChart3, Award } from 'lucide-react';
 
 export const ChanTrang = () => {
   return (
@@ -9,12 +9,14 @@ export const ChanTrang = () => {
           {/* Cột 1: Thương hiệu */}
           <div className="space-y-3">
             <div className="flex items-center gap-2.5">
-              <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#ec1921] text-white shadow">
-                <GraduationCap className="h-6 w-6" />
-              </span>
+              <img
+                src="/logo-ptit.jpg"
+                alt="Logo PTIT"
+                className="h-10 w-10 rounded-xl bg-white object-contain p-0.5 shadow"
+              />
               <div>
                 <p className="text-base font-black text-[#08345c] dark:text-white">
-                  EXAM<span className="text-[#004fad] dark:text-sky-400">HUB</span>
+                  PTIT<span className="text-[#004fad] dark:text-sky-400">TEST</span>
                 </p>
                 <p className="text-[10px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
                   Hệ thống thi trắc nghiệm trực tuyến
@@ -90,7 +92,7 @@ export const ChanTrang = () => {
       <div className="border-t border-[#d3e0e8] bg-[#08345c] py-3.5 text-white dark:border-slate-800 dark:bg-[#051c33]">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 text-xs sm:flex-row sm:px-6 lg:px-8">
           <p className="font-medium text-sky-100">
-            © 2026 PTIT ExamHub — Bài tập lớn cuối kỳ Lập trình Web (Đề tài 2)
+            © 2026 PTITTEST — Bài tập lớn cuối kỳ Lập trình Web (Đề tài 2)
           </p>
           <div className="flex items-center gap-4 text-[11px] font-semibold text-[#f4c758]">
             <span className="inline-flex items-center gap-1">

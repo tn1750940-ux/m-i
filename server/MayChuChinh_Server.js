@@ -24,8 +24,15 @@ const taoUngDungExpress = () => {
   ungDung.use(
     cors({
       origin: (nguonGoi, callback) => {
+        const laNguonDevHopLe =
+          bienMoiTruong.moiTruong !== 'production' &&
+          nguonGoi &&
+          (/^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/i.test(nguonGoi) ||
+            /^https:\/\/[a-z0-9-]+\.trycloudflare\.com$/i.test(nguonGoi));
+
         if (
           !nguonGoi ||
+          laNguonDevHopLe ||
           bienMoiTruong.danhSachNguonCORS.includes('*') ||
           bienMoiTruong.danhSachNguonCORS.includes(nguonGoi)
         ) {

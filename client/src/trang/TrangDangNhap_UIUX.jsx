@@ -107,6 +107,15 @@ export const TrangDangNhap = () => {
             autoComplete="current-password"
           />
 
+          <div className="flex justify-end">
+            <Link
+              to="/quen-mat-khau"
+              className="text-xs font-bold text-[#004fad] hover:underline dark:text-sky-400"
+            >
+              Quên mật khẩu?
+            </Link>
+          </div>
+
           <NutBam loai="submit" bienThe="chinh" lopBoSung="w-full" dangXuLy={dangXuLy}>
             Đăng nhập
           </NutBam>

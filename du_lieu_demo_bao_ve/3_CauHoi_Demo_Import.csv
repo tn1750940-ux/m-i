@@ -1,0 +1,5 @@
+﻿noi_dung,loai_cau_hoi,do_kho,dap_an_a,dap_an_b,dap_an_c,dap_an_d,dap_an_dung,giai_thich,diem
+Giao thức HTTPS mặc định hoạt động trên cổng (port) TCP số bao nhiêu?,mot_dap_an,de,443,80,22,3306,A,HTTP dùng cổng 80 còn HTTPS (HTTP qua TLS/SSL) dùng cổng mặc định 443.,1
+Hệ thống phân giải tên miền DNS có chức năng chính là gì?,mot_dap_an,de,Ánh xạ tên miền dễ nhớ (VD: ptit.edu.vn) sang địa chỉ IP tương ứng,Mã hóa mật khẩu người dùng bằng thuật toán bcrypt,Nén hình ảnh trên trình duyệt web,Cấp phát địa chỉ MAC vật lý cho card mạng,A,DNS (Domain Name System) phân giải tên miền thành địa chỉ IPv4/IPv6.,1
+Bản ghi DNS nào dùng để trỏ trực tiếp một tên miền gốc (@) tới một địa chỉ IPv4?,mot_dap_an,de,A Record,MX Record,TXT Record,SRV Record,A,A Record ánh xạ tên miền sang địa chỉ IPv4 32-bit.,1
+Quá trình bắt tay 3 bước (Three-way Handshake) của giao thức TCP gồm những gói tin cờ nào theo đúng thứ tự?,mot_dap_an,trung_binh,SYN -> SYN-ACK -> ACK,ACK -> SYN -> FIN,GET -> POST -> 200 OK,HELLO -> KEY -> DONE,A,"Client gửi SYN, Server phản hồi SYN-ACK và Client xác nhận bằng ACK để thiết lập kết nối.",1
